@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "marcomm-ai",
+  "displayName": "Marcomm AI",
+  "version": "1.0.0",
+  "description": "Manage press releases and blog posts and track news coverage in your Marcomm AI workspace. Drafts follow your approval rules.",
+  "logo": "assets/logo.png",
+  "author": { "name": "Digitalog Technologies Inc", "url": "https://digitalog.ai" },
+  "repository": "https://github.com/alex-digitalog/marcomm-gemini-extension",
+  "keywords": ["press release", "public relations", "media monitoring", "blog", "newsroom", "corporate communications"],
+  "suggestedPrompts": [
+    "List my latest press releases.",
+    "Summarize the last 30 days of news coverage about our company.",
+    "Draft a press release announcing our new product launch and save it."
+  ]
+}

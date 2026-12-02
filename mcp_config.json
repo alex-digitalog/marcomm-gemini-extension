@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "marcomm": {
+      "serverUrl": "https://app.marcomm.works/api/mcp"
+    }
+  }
+}

@@ -22,3 +22,13 @@ Write: press release drafts, blog post drafts, approval requests. Publishing and
 - Support: help@digitalog.ai
 
 MIT License.
+
+## Antigravity CLI
+
+The same repository is an Antigravity plugin (`.antigravity-plugin/plugin.json`, `mcp_config.json`, `skills/`).
+
+```
+agy plugin install https://github.com/alex-digitalog/marcomm-gemini-extension
+```
+
+Sign-in uses OAuth with Dynamic Client Registration; the first tool call opens a browser window.
